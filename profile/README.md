@@ -1,9 +1,24 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Avocado-Desktop/.github/main/profile/avocado.svg" alt="" width="96"></p>
+<div align="center">
 
-<h1 align="center">Avocado</h1>
+<img src="https://raw.githubusercontent.com/Avocado-Desktop/.github/main/profile/avocado.svg" alt="" width="96">
 
-[Avocado](https://github.com/Avocado-Desktop/app) is a free, open-source music player for the Linux desktop. It plays YouTube Music, with or without an account, and your own music from servers such as Navidrome and Gonic.
+# Avocado
 
-<p align="center"><a href="https://github.com/Avocado-Desktop/app"><img src="https://raw.githubusercontent.com/Avocado-Desktop/.github/main/profile/screenshot.webp" alt="An artist's page in Avocado, with a song playing" width="800"></a></p>
+**A free, open-source music player for the Linux desktop**
 
-Avocado is not affiliated with or endorsed by Google or YouTube.
+</div>
+
+<a href="https://github.com/Avocado-Desktop/app"><img src="https://raw.githubusercontent.com/Avocado-Desktop/.github/main/profile/screenshot.webp" alt="An artist's page in Avocado, with a song playing" width="100%"></a>
+
+## What it plays
+
+- **YouTube Music**, with or without an account
+- **Your own music**, from servers such as Navidrome and Gonic
+
+## Get it
+
+There are no packages yet. [Build it from source](https://github.com/Avocado-Desktop/app#install) in a few commands.
+
+---
+
+<sub>Avocado is not affiliated with or endorsed by Google or YouTube.</sub>
