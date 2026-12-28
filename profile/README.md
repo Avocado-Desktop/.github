@@ -17,8 +17,12 @@
 
 ## Get it
 
-There are no packages yet. [Build it from source](https://github.com/Avocado-Desktop/app#install) in a few commands.
+[**Download the AppImage**](https://github.com/Avocado-Desktop/app/releases/latest/download/Avocado-x86_64.AppImage), or use Nix:
+
+```sh
+nix run github:Avocado-Desktop/app
+```
 
 ---
 
-<sub>Avocado is not affiliated with or endorsed by Google or YouTube.</sub>
+<sub>Avocado is not affiliated with Google or YouTube.</sub>
